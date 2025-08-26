@@ -1,0 +1,237 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* O vh significa "viewport height" (altura da tela visível).
+O que significa height: 100vh?
+Isso faz com que o body ocupe 100% da altura da tela. */
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: #F2F0EF ;
+}
+
+/* Container do login */
+.login-container {
+  padding: 30px;
+  border-radius: 8px;
+  min-width: 400px;
+  width: 35%;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.login-container h1 {
+  padding: 30px;
+  border-radius: 8px;
+  
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Container do cadastro */
+.cadastro-container h1 {
+  
+  padding: 30px;
+  border-radius: 8px;
+  
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.cadastro-container {
+  
+  padding: 30px;
+  border-radius: 8px;
+  min-width: 400px;
+  width: 35%;
+  text-align: center;
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Logo */
+.logo {
+  width: 100px;
+  margin-bottom: 20px;
+}
+
+/* Título */
+h2 {
+  margin-bottom: 20px;
+}
+
+/* Inputs */
+.input-group {
+  margin-bottom: 15px;
+}
+
+.input-group p {
+  font-size: 16px;
+}
+
+input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 16px;
+}
+
+/* Botão */
+button {
+  width: 100%;
+  padding: 10px;
+  background-color: #005594;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+button:active {
+  background-color: #004494;
+}
+
+/* Link */
+p {
+  margin-top: 10px;
+}
+
+p a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+p a:hover {
+  text-decoration: underline;
+}
+
+div p .inicio {
+  color: red;
+}
+
+.laranja-primario {
+  margin-top: 20px;
+  color: #f6bf86;
+}
+
+.laranja-secundario {
+  margin-top: 20px;
+  color: #f78b1f;
+}
+
+.azul-senac {
+  color: #005594;
+}
+
+.branco {
+  color: #ccc;
+}
+/* 
+Estiliza somente os elementos com a classe .inicio
+Se estiverem dentro de um <p>
+Que por sua vez esteja dentro de uma <div> */
+
+p a {
+  text-decoration: none;
+  color: #007bff;
+}
+
+/* <p>
+  <a href="#">Este link será estilizado</a>
+</p>
+
+
+<a href="#">Este link NÃO será estilizado</a>
+<p>Texto normal</p> */
+
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 500px; /* Largura máxima para telas grandes */
+  text-align: center;
+}
+
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="number"],
+input[type="tel"],
+input[type="url"],
+input[type="search"],
+input[type="color"],
+input[type="date"],
+input[type="datetime-local"],
+input[type="month"],
+input[type="time"],
+input[type="week"],
+input[type="file"],
+input[type="range"],
+input[type="radio"],
+input[type="checkbox"] {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+input[type="radio"],
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 10px;
+}
+
+input[type="submit"],
+input[type="reset"],
+input[type="button"],
+input[type="image"] {
+  padding: 10px 20px;
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 10px;
+}
+
+input[type="submit"]:hover,
+input[type="reset"]:hover,
+input[type="button"]:hover,
+input[type="image"]:hover {
+  background-color: #0056b3;
+}
+
+input[type="range"] {
+  width: 100%;
+}
+
+input[type="hidden"] {
+  display: none;
+}
